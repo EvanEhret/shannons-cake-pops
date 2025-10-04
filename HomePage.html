@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shannon’s Cake Pops</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #fffaf7;
+      color: #333;
+    }
+    header {
+      background: #ff7eb9;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      margin: 0;
+      padding: 10px;
+      background: #ff4c8b;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .product {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+    .product img {
+      max-width: 100%;
+      border-radius: 8px;
+    }
+    footer {
+      background: #ff7eb9;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    form input, form textarea, form button {
+      display: block;
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    form button {
+      background: #ff4c8b;
+      color: white;
+      font-size: 16px;
+      border: none;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #e0437c;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Shannon’s Cake Pops</h1>
+    <p>Handmade with love, dipped in sweetness 🍭</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#products">Cake Pops</a>
+    <a href="#order">Order</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Welcome! Shannon has been making delicious cake pops for friends and family for years. 
+    Now, she’s excited to share them with everyone. Each pop is baked fresh and decorated by hand.</p>
+  </section>
+
+  <section id="products">
+    <h2>Our Cake Pops</h2>
+    <div class="products">
+      <div class="product">
+        <img src="KingCakeCakepop.jpeg" alt="King Cake Cake Pop">
+        <h3>'King Cake' Cake Pop</h3>
+        <p>$3.00 each</p>
+      </div> 
+<div class="product">
+        <img src="BunnyCakepop.jpeg" alt="King Cake Cake Pop">
+        <h3>Bunny Cake Pop</h3>
+        <p>$3.00 each</p>
+      </div>
+      <div class="product">
+        <img src="StrawberryCakepop.jpeg" alt="Strawberry Cake Pop">
+        <h3>Strawberry Cake Pop</h3>
+        <p>$2.50 each</p>
+      </div>
+      <div class="product">
+        <img src="VanillaCakepop.jpeg" alt="Vanilla Cake Pop">
+        <h3>Vanilla Cake Pop</h3>
+        <p>$2.50 each</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="order">
+    <h2>Place an Order</h2>
+    <form action="mailto:yourmomsemail@example.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="What flavors would you like? How many?" required></textarea>
+      <button type="submit">Send Order</button>
+    </form>
+    <p><i>We’ll confirm your order by email!</i></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Shannon’s Cake Pops | Made with 💖</p>
+  </footer>
+
+</body>
+</html>
